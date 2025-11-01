@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indicord - Business Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('./images/cover.png');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .btn-hover:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body class="font-sans">
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-blue-600">Indicord</h1>
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Home</a>
+                </li>
+                <li><a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">About</a>
+                </li>
+                <li><a href="#" class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Advice</a>
+                </li>
+                <li><a href="#"
+                        class="text-gray-700 hover:text-blue-600 font-medium transition duration-300">Contact</a></li>
+            </ul>
+
+            <button class="md:hidden text-gray-700 focus:outline-none">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </header>
+
+
+    <section class="hero-bg text-white py-20 md:py-32">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">EMPOWER <br> YOUR BUSINESS</h1>
+            <p class="text-lg md:text-xl mb-10 max-w-2xl mx-auto">We know how large objects will act, but things on a
+                small scale.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <button
+                    class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-medium transition duration-300 btn-hover">Get
+                    Quote Now</button>
+                <button
+                    class="bg-transparent border-2 border-white hover:bg-white hover:text-gray-900 text-white px-8 py-3 rounded-lg font-medium transition duration-300 btn-hover">Learn
+                    More</button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div class="bg-white p-8 rounded-lg shadow-md transition duration-300 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-line text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Digital Marketing</h3>
+                    <p class="text-gray-600">We focus on ergonomics and meeting you where you work.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md transition duration-300 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-trophy text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">National top 50 firms</h3>
+                    <p class="text-gray-600">Just type what's on your mind and we'll get you there.</p>
+                </div>
+
+    
+                <div class="bg-blue-600 text-white p-8 rounded-lg shadow-md transition duration-300 card-hover">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-lightbulb text-blue-600 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Digital Marketing</h3>
+                    <p class="text-white">We focus on ergonomics and meeting you where you work.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">ABOUT US</h2>
+            <p class="text-gray-600 max-w-3xl mx-auto mb-12">Problems trying to resolve the conflict between the two
+                major realms of Classical physics: Newtonian mechanics</p>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <h3 class="text-3xl font-bold text-blue-600 mb-2">3K</h3>
+                    <p class="text-gray-600">CASES DONE</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-3xl font-bold text-blue-600 mb-2">45</h3>
+                    <p class="text-gray-600">HAPPY CUSTOMERS</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-3xl font-bold text-blue-600 mb-2">12+</h3>
+                    <p class="text-gray-600">AWARD WINNING</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-3xl font-bold text-blue-600 mb-2">1.5K</h3>
+                    <p class="text-gray-600">CASES DONE</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">ADVICE</h2>
+            <p class="text-gray-600 max-w-3xl mx-auto mb-12">Problems trying to resolve the conflict between the two
+                major realms of Classical physics: Newtonian mechanics</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md transition duration-300 card-hover">
+                    <h3 class="text-xl font-bold mb-4">A single source of truth</h3>
+                    <p class="text-gray-600">Newton thought that light was made up of particles, but then it</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md transition duration-300 card-hover">
+                    <h3 class="text-xl font-bold mb-4">Fastest way to organize</h3>
+                    <p class="text-gray-600">"Quantum mechanics" is the description of the behaviour of matter</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md transition duration-300 card-hover">
+                    <h3 class="text-xl font-bold mb-4">Fastest way to take action</h3>
+                    <p class="text-gray-600">They describe a universe consisting of bodies moving</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md transition duration-300 card-hover">
+                    <h3 class="text-xl font-bold mb-4">Work better together</h3>
+                    <p class="text-gray-600">They finally obtained a consistent description of the behaviour</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">BUSINESS SERVICES</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Problems trying to resolve the conflict between the two major
+                    realms of Classical physics: Newtonian mechanics.</p>
+            </div>
+
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80"
+                        alt="Office" class="rounded-lg shadow-md w-full">
+                </div>
+                <div class="lg:w-1/2">
+                    <h3 class="text-3xl font-bold mb-6">Most trusted in our field</h3>
+                    <p class="text-gray-600 mb-6">Most calendars are designed for teams. Slate is designed for
+                        freelancers who want a simple way to plan their schedule.</p>
+
+                    <div class="mb-6">
+                        <h4 class="text-lg font-bold mb-2">The quick fox jumps over the lazy dog</h4>
+                        <p class="text-gray-600">Things on a very small scale ...</p>
+                    </div>
+
+                    <div>
+                        <h4 class="text-lg font-bold mb-2">The quick fox jumps over the lazy dog</h4>
+                        <p class="text-gray-600">Things on a very small scale ...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">CONTACT US</h2>
+            <p class="text-gray-600 max-w-3xl mx-auto mb-12">Problems trying to resolve the conflict between the two
+                major realms of Classical physics: Newtonian mechanics</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md transition duration-300 card-hover">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-phone text-blue-600 text-2xl"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4">georgia.young@example.com<br>georgia.young@ple.com</p>
+                    <h5 class="font-bold mb-4">Get Support</h5>
+                    <button
+                        class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg transition duration-300 btn-hover">Submit
+                        Request</button>
+                </div>
+
+                <div class="bg-blue-600 text-white p-8 rounded-lg shadow-md transition duration-300 card-hover">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-map-marker-alt text-blue-600 text-2xl"></i>
+                    </div>
+                    <p class="mb-4">georgia.young@example.com<br>georgia.young@ple.com</p>
+                    <h5 class="font-bold mb-4">Get Support</h5>
+                    <button
+                        class="bg-white hover:bg-gray-100 text-blue-600 px-6 py-2 rounded-lg transition duration-300 btn-hover">Submit
+                        Request</button>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-md transition duration-300 card-hover">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-envelope text-blue-600 text-2xl"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4">georgia.young@example.com<br>georgia.young@ple.com</p>
+                    <h5 class="font-bold mb-4">Get Support</h5>
+                    <button
+                        class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg transition duration-300 btn-hover">Submit
+                        Request</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-16">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <form class="bg-white p-8 rounded-lg shadow-md">
+                <div class="mb-6">
+                    <input type="text" placeholder="Name*"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div class="mb-6">
+                    <input type="email" placeholder="Email*"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div class="mb-6">
+                    <input type="tel" placeholder="Phone number"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <div class="mb-6">
+                    <textarea placeholder="Comment" rows="4"
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                </div>
+                <div class="mb-6">
+                    <select
+                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <option value="">How did you find us?</option>
+                        <option value="">Toshkent</option>
+                        <option value="">Buxro</option>
+                        <option value="">Farg'ona</option>
+                        <option value="">Namangan</option>
+                        <option value="">Samarqand</option>
+                    </select>
+                </div>
+                <button
+                    class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-lg font-medium transition duration-300 btn-hover">Contact
+                    Us</button>
+            </form>
+        </div>
+    </section>
+
+
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Company Info</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">About us</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Carrier</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">We are hiring</a>
+                        </li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Legal</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">About us</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Carrier</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">We are hiring</a>
+                        </li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Features</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Business
+                                Marketing</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">User Analytic</a>
+                        </li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Live Chat</a>
+                        </li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Unlimited
+                                Support</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Resources</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">IOS & Android</a>
+                        </li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Watch a Demo</a>
+                        </li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">Customers</a>
+                        </li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition duration-300">API</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Get In Touch</h3>
+                    <ul class="space-y-2">
+                        <li class="text-gray-300">(480) 555-0103</li>
+                        <li class="text-gray-300">4517 Washington Ave</li>
+                        <li class="text-gray-300">debra.holt@example.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-gray-700 text-center text-gray-400">
+                <p>Made With Love By Indicord All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
